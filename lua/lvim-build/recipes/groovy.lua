@@ -32,14 +32,14 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("gradle build", "Build", { bin, "build" }),
-            act("gradle test", "Test", { bin, "test" }),
-            act("gradle run", "Run", { bin, "run" }),
+            act("gradle build", "Build", { exe, "build" }),
+            act("gradle test", "Test", { exe, "test" }),
+            act("gradle run", "Run", { exe, "run" }),
         }
     end,
 }

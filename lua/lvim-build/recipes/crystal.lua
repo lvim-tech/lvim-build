@@ -32,14 +32,14 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("crystal build", "Build", { bin, "build" }),
-            act("crystal run", "Run", { bin, "run" }),
-            act("crystal spec", "Test", { bin, "spec" }),
+            act("crystal build", "Build", { exe, "build" }),
+            act("crystal run", "Run", { exe, "run" }),
+            act("crystal spec", "Test", { exe, "spec" }),
         }
     end,
 }

@@ -32,13 +32,13 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("asdf load-system", "Build", { bin, "--eval", "(asdf:load-system :app)", "--quit" }),
-            act("asdf test-system", "Test", { bin, "--eval", "(asdf:test-system :app)", "--quit" }),
+            act("asdf load-system", "Build", { exe, "--eval", "(asdf:load-system :app)", "--quit" }),
+            act("asdf test-system", "Test", { exe, "--eval", "(asdf:test-system :app)", "--quit" }),
         }
     end,
 }

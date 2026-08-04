@@ -32,14 +32,14 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("odin build", "Build", { bin, "build", "." }),
-            act("odin run", "Run", { bin, "run", "." }),
-            act("odin test", "Test", { bin, "test", "." }),
+            act("odin build", "Build", { exe, "build", "." }),
+            act("odin run", "Run", { exe, "run", "." }),
+            act("odin test", "Test", { exe, "test", "." }),
         }
     end,
 }

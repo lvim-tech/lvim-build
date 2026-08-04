@@ -32,14 +32,14 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("meson setup build", "Build", { bin, "setup", "build", "--reconfigure" }),
-            act("meson compile", "Build", { bin, "compile", "-C", "build" }),
-            act("meson test", "Test", { bin, "test", "-C", "build" }),
+            act("meson setup build", "Build", { exe, "setup", "build", "--reconfigure" }),
+            act("meson compile", "Build", { exe, "compile", "-C", "build" }),
+            act("meson test", "Test", { exe, "test", "-C", "build" }),
         }
     end,
 }

@@ -32,12 +32,12 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("nu config.nu", "Run", { bin, "config.nu" }),
+            act("nu config.nu", "Run", { exe, "config.nu" }),
         }
     end,
 }

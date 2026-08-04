@@ -32,13 +32,13 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("spago build", "Build", { bin, "build" }),
-            act("spago test", "Test", { bin, "test" }),
+            act("spago build", "Build", { exe, "build" }),
+            act("spago test", "Test", { exe, "test" }),
         }
     end,
 }

@@ -32,12 +32,12 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("fish -n (syntax check)", "Build", { bin, "-n", "config.fish" }),
+            act("fish -n (syntax check)", "Build", { exe, "-n", "config.fish" }),
         }
     end,
 }

@@ -32,14 +32,14 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("rescript build", "Build", { bin, "build" }),
-            act("rescript build -w", "Run", { bin, "build", "-w" }),
-            act("rescript clean", "Build", { bin, "clean" }),
+            act("rescript build", "Build", { exe, "build" }),
+            act("rescript build -w", "Run", { exe, "build", "-w" }),
+            act("rescript clean", "Build", { exe, "clean" }),
         }
     end,
 }

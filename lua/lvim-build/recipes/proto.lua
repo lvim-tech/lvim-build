@@ -28,7 +28,6 @@ return {
         if not FT[ctx.ft] or ctx.file == "" then
             return {}
         end
-        local base = vim.fn.fnamemodify(ctx.file, ":t")
         local cwd = vim.fs.dirname(ctx.file)
         local out = {}
         local function add(exe, name, group, argv)

@@ -32,12 +32,12 @@ return {
             return {}
         end
         local cwd = vim.fs.dirname(marker)
-        local bin = bin(cwd)
+        local exe = bin(cwd)
         local function act(name, group, argv)
             return { name = name, group = group, cmd = argv, cwd = cwd }
         end
         return {
-            act("gprbuild", "Build", { bin }),
+            act("gprbuild", "Build", { exe }),
             act("alr build", "Build", { "alr", "build" }),
             act("alr test", "Test", { "alr", "test" }),
         }
