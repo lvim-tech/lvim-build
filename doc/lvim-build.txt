@@ -20,7 +20,7 @@ grouped and frecency-ordered. Selecting an action executes it through
 lvim-tasks (REQUIRED: build detects and describes, tasks runs and displays —
 output panel, spinner, restart, and problem-matcher → quickfix inherited),
 and remembers the choice per project so `:LvimBuild redo` re-runs it with no
-UI. Requires Neovim >= 0.11.
+UI. Requires Neovim >= 0.12.
 
 Detection is synchronous but cheap: root markers are stat'ed first, files
 (Makefile, package.json, …) are parsed only when their marker exists, and
