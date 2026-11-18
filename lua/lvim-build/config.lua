@@ -49,7 +49,7 @@ return {
     icons = {
         build = "󰏗", -- the chooser / overlay lead glyph
         action = "󰐊", -- fallback lead glyph for an action row without a filetype icon
-        expand_open = "", -- section caret, expanded
-        expand_closed = "", -- section caret, collapsed
+        expand_open = "󰅀", -- section caret, expanded
+        expand_closed = "󰅂", -- section caret, collapsed
     },
 }
