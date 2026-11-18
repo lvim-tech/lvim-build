@@ -80,7 +80,9 @@ end
 ---@param ctx LvimBuildContext
 ---@return string
 local function action_icon(ctx)
-    local icon = iconlib.get(ctx.file ~= "" and ctx.file or "x.txt", {}).glyph
+    -- `font = true`: the badge is painted in the row's colour, which only a font glyph can take (an
+    -- lvim-icons image's colour IS its image id)
+    local icon = iconlib.get(ctx.file ~= "" and ctx.file or "x.txt", { font = true }).glyph
     if not icon or icon == "" then
         icon = config.icons.action
     end
