@@ -50,6 +50,8 @@ no UI.
 - [lvim-ui](https://github.com/lvim-tech/lvim-ui) (the chooser)
 - Optional: [sqlite.lua](https://github.com/kkharji/sqlite.lua) for the durable frecency/redo
   memory, [lvim-icons](https://github.com/lvim-tech/lvim-icons) for the filetype icons
+- Optional: [lvim-hud](https://github.com/lvim-tech/lvim-hud) (the `:LvimBuild last` statusline overlay),
+  [lvim-lang](https://github.com/lvim-tech/lvim-lang) (toolchain resolution)
 
 ## Installation
 
@@ -66,6 +68,9 @@ lvim-installer installs plugins through Neovim's built-in `vim.pack`, so no exte
 manager is needed.
 
 ### Native (vim.pack)
+
+[lvim-pack](https://github.com/lvim-tech/lvim-pack) installs and loads the required plugins by itself (from
+`pack.lua`); other plugin managers do not, so list them as below.
 
 ```lua
 vim.pack.add({

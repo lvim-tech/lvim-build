@@ -86,11 +86,13 @@ function M.check()
         health.error("lvim-ui / lvim-utils not found — the chooser cannot open")
     end
 
-    -- the usage store (warn-only: memory degrades to session-only without sqlite)
-    local ok_store, store = pcall(require, "lvim-utils.store")
-    if ok_store then
-        store.health(health, false)
+    -- Everything below runs modules that require the dependencies.
+    if not (ok_ui and ok_utils) then
+        return
     end
+
+    -- the usage store (warn-only: memory degrades to session-only without sqlite)
+    require("lvim-utils.store").health(health, false)
     if require("lvim-build.memory").persistent() then
         health.ok("usage store open (frecency + redo survive restarts)")
     else
