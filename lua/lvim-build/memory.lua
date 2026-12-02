@@ -54,8 +54,8 @@ local function ensure()
         return db
     end
     opened = true
-    local ok, store = pcall(require, "lvim-utils.store")
-    if not ok or not store.available() then
+    local store = require("lvim-utils.store")
+    if not store.available() then
         return nil
     end
     db = store.new({

@@ -53,11 +53,7 @@ end
 ---@param action LvimBuildAction
 ---@return boolean started
 local function execute(ctx, action)
-    local ok, tasks = pcall(require, "lvim-tasks")
-    if not ok then
-        notify("lvim-tasks is required to run actions (install lvim-tech/lvim-tasks)", vim.log.levels.ERROR)
-        return false
-    end
+    local tasks = require("lvim-tasks")
     save_buffers()
     memory.record(ctx.root, ctx.ft, action.name)
     tasks.run({
