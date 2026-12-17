@@ -44,7 +44,7 @@ no UI.
 
 ## Requirements
 
-- Neovim >= 0.12
+- Neovim >= 0.13
 - [lvim-tasks](https://github.com/lvim-tech/lvim-tasks) — **required**: the execution backend
 - [lvim-utils](https://github.com/lvim-tech/lvim-utils) (palette / merge / store / icons)
 - [lvim-ui](https://github.com/lvim-tech/lvim-ui) (the chooser)

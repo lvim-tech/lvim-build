@@ -20,7 +20,7 @@ grouped and frecency-ordered. Selecting an action executes it through
 lvim-tasks (REQUIRED: build detects and describes, tasks runs and displays —
 output panel, spinner, restart, and problem-matcher → quickfix inherited),
 and remembers the choice per project so `:LvimBuild redo` re-runs it with no
-UI. Requires Neovim >= 0.12, lvim-tasks, lvim-ui and lvim-utils. Optional:
+UI. Requires Neovim >= 0.13, lvim-tasks, lvim-ui and lvim-utils. Optional:
 lvim-hud (the `:LvimBuild last` statusline overlay), lvim-lang (toolchain
 resolution), sqlite.lua (durable frecency/redo memory).
 lvim-pack installs and loads the required plugins by itself (from pack.lua);
